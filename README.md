@@ -1,11 +1,11 @@
 # 📚 Cardano Educational Resources (2026 Edition)
 
-Welcome to the ultimate guide for learning about the Cardano blockchain. Whether you are a newcomer looking to understand "What is ADA?" or a senior developer building on-chain, this list covers the best of the ecosystem.
+A guide for learning about the Cardano blockchain. Whether you are a newcomer looking to understand "What is ada?" or a senior developer building on-chain, this list covers the best of the ecosystem.
 
 ---
 
 ## 🎓 Core Learning Platforms
-*Official and foundational courses for all levels.*
+*Foundational courses for all levels.*
 
 * **[Cardano Academy](https://cardanofoundation.org/en/academy)**: The flagship learning portal by the Cardano Foundation.
     * **CBCA Certification**: The *Cardano Blockchain Certified Associate* is a professional-grade certification.
